@@ -5,12 +5,13 @@ import * as regras from "./regras.ts";
 
 export function valorDoIngresso(precoBase: number) {
     return(tipo: TipoIngresso): number => 
-        tipo === "meia" ? Math.round((precoBase / 2 * 100) / 100) : precoBase;
+        tipo === "meia" ? Math.round((precoBase / 2) * 100) / 100 : precoBase;
 }
 
 export function aplicarTaxa(percentual: number) {
-  return (valor:number): number => Math.round((valor * 100) / 100) + (valor * percentual);
+  return (valor:number): number => Math.round((valor + valor * percentual) * 100) / 100;
 }
+
 
 export function montarIngressos(
     precoBase: number,
