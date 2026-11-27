@@ -49,7 +49,7 @@ export class Bilheteria {
     const ingressos = montarIngressos(evento.preco, pedido.ingressos, direitoAMeia);
     const total = calcularTotal(ingressos);
 
-    // 4. cobrar (partes B e C entram aqui)
+    // 4. cobrar
     try {
     await comTempoLimite(this.#pagar(total), this.#limitePagamentoMs);
     } catch {
