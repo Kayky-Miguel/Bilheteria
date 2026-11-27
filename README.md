@@ -61,11 +61,13 @@ curl -X POST localhost:3000/reservas -H 'Content-Type: application/json' \
 
 | Cenário | Pedidos | Tempo (ms) | Vendidos | Poltrona ocupada | Falha de pagamento |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| Padrão (`main.ts`) | 200 | 246(ms) | 92 | 101 | 7 |
+| Padrão (`main.ts`) | 200 | 246(ms) | 91 | 100 | 9 |
+
+OBS: No vídeo, esqueci de reiniciar o servidor. Logo, os valores do bench ficaram diferentes.
 
 O bench ocupa as poltronas do evento 1: para rodar de novo, parem o `npm start` (Ctrl+C) e subam outra
 vez.
 
 O que os números mostram:
 
-Os números mostram que houve 92 poltronas vendidas, 101 poltronas que estão ocupadas, 7 que falharam na hora de pagar.
+Os números mostram que houve 91 poltronas vendidas, 100 poltronas que estão ocupadas, 9 que falharam na hora de pagar.
