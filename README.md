@@ -67,3 +67,5 @@ O bench ocupa as poltronas do evento 1: para rodar de novo, parem o `npm start` 
 vez.
 
 O que os números mostram:
+
+Os números mostram que houve 92 poltronas vendidas, 101 poltronas que estão ocupadas, 7 que falharam na hora de pagar.
